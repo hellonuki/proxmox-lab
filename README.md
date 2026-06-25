@@ -1,0 +1,2 @@
+# proxmox-lab
+lab server
